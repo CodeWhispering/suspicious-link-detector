@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Detector de links suspeitos: cole um link ou a mensagem inteira e veja os sinais de golpe, sem abrir o link." />
+    <meta name="theme-color" content="#0e0f11" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Detector de links suspeitos</title>
+  </head>
+  <body data-state="ready">
+    <header class="top">
+      <img src="/favicon.svg" alt="" width="34" height="34" />
+      <div>
+        <h1 class="top__title">Detector de links suspeitos</h1>
+        <p class="top__lead">Cole um link ou a mensagem inteira. A análise é feita aqui e <strong>o link não é aberto</strong>.</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="input">
+        <label class="input__label" for="text">Link ou mensagem</label>
+        <textarea id="text" rows="5" spellcheck="false" autocomplete="off" placeholder="https://… ou a mensagem que você recebeu por SMS, WhatsApp ou e-mail"></textarea>
+        <div class="examples">
+          <span>Exemplos:</span>
+          <button type="button" class="chip" data-example="mensagem">mensagem de "encomenda retida"</button>
+          <button type="button" class="chip" data-example="arroba">link com @</button>
+          <button type="button" class="chip" data-example="subdominio">banco no começo do endereço</button>
+          <button type="button" class="chip" data-example="homografo">letras de outro alfabeto</button>
+          <button type="button" class="chip" data-example="oficial">site oficial</button>
+        </div>
+      </section>
+
+      <section class="verdict" id="verdict" hidden aria-live="polite">
+        <div class="verdict__head">
+          <p class="verdict__level" id="v-level"></p>
+          <div class="meter" aria-hidden="true"><span id="v-meter"></span></div>
+          <p class="verdict__score" id="v-score"></p>
+        </div>
+        <p class="verdict__summary" id="v-summary"></p>
+        <ul class="signals" id="v-cues"></ul>
+      </section>
+
+      <div class="links" id="links"></div>
+
+      <aside class="advice" id="advice" hidden>
+        <h2>Na dúvida</h2>
+        <ul>
+          <li><strong>Não clique.</strong> Abra o aplicativo ou digite o endereço do banco ou da loja você mesmo.</li>
+          <li>Banco, governo e Correios <strong>não pedem senha, código do SMS nem Pix</strong> por mensagem.</li>
+          <li>Se já clicou e digitou a senha: troque-a no app oficial e avise o banco pelo número do cartão.</li>
+          <li>Avise a empresa imitada pelos canais oficiais dela; no e-mail, marque a mensagem como phishing.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="foot">
+      <p>Análise heurística: aponta sinais comuns de golpe e explica cada um, mas um link sem sinais não é garantia de segurança. Nada do que você cola sai deste navegador.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

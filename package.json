@@ -1,0 +1,33 @@
+{
+  "name": "suspicious-link-detector",
+  "version": "1.0.0",
+  "description": "Detector heurístico de links suspeitos: aponta sinais de golpe num endereço ou numa mensagem colada (SMS, WhatsApp, e-mail) — marca imitada, domínio parecido, caracteres disfarçados, @ no endereço, encurtador, redirecionamento — sem abrir o link. Painel e linha de comando.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "links": "node bin/links.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "bin": {
+    "detector-links": "bin/links.js"
+  },
+  "author": "NullVulp",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/pt-mono": "^5.3.1",
+    "@fontsource/pt-sans": "^5.3.1",
+    "tldts": "^7.6.6"
+  },
+  "devDependencies": {
+    "jsdom": "^31.1.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
