@@ -2,7 +2,7 @@
 
 # Detector de links suspeitos
 
-[![Testes](https://github.com/NullVulp/suspicious-link-detector/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/suspicious-link-detector/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/suspicious-link-detector/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/suspicious-link-detector/actions/workflows/testes.yml)
 
 Cole um link, ou a mensagem inteira que chegou por SMS, WhatsApp ou e-mail, e veja os sinais de golpe explicados em português. **O link nunca é aberto**: a análise é feita só sobre o texto do endereço, no próprio navegador, e nada é enviado a lugar nenhum.
 

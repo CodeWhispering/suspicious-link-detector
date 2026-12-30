@@ -16,7 +16,7 @@ describe('sites oficiais', () => {
     }
     // palavras comuns que contêm o nome de uma marca curta não são marca
     expect(analyzeUrl('https://internet.com.br').signals).toEqual([]);
-    expect(analyzeUrl('https://github.com/NullVulp').level).toBe('sem-sinais');
+    expect(analyzeUrl('https://github.com/CodeWhispering').level).toBe('sem-sinais');
   });
 
   it('domínio oficial com redirecionamento para fora ou arquivo perigoso ainda pede atenção', () => {

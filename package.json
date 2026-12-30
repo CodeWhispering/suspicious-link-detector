@@ -15,7 +15,7 @@
   "bin": {
     "detector-links": "bin/links.js"
   },
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "engines": {
     "node": ">=20"
